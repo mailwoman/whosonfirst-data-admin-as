@@ -1,0 +1,81 @@
+{
+  "id": 9895008210,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.73390646652535,-14.32277028710451,-170.73390646652535,-14.32277028710451",
+    "geom:latitude":-14.32277,
+    "geom:longitude":-170.733906,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1669451: name \"Malaeimi\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1669451"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1669451: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1669451"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1669451: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1669451"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF locality 1125904103 (T\u0101funa).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF locality 1125904103 (T\u0101funa), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Malaeimi"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        1125904103
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1669451
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"a5c5af3ec84f9e286ec615a1165c22ae",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "locality_id":1125904103,
+            "neighbourhood_id":9895008210,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008210,
+    "wof:lastmodified":1794684277,
+    "wof:name":"Malaeimi",
+    "wof:parent_id":1125904103,
+    "wof:placetype":"neighbourhood",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.73390646652535,
+    -14.32277028710451,
+    -170.73390646652535,
+    -14.32277028710451
+],
+  "geometry": {"coordinates":[-170.73390646652535,-14.32277028710451],"type":"Point"}
+}

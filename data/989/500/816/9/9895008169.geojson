@@ -1,0 +1,81 @@
+{
+  "id": 9895008169,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.69223356030793,-14.27123649960913,-170.69223356030793,-14.27123649960913",
+    "geom:latitude":-14.271236,
+    "geom:longitude":-170.692234,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389178: name \"Satala\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389178"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389178: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389178"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389178: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389178"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Satala"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1389178
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"ea56f619645b32439bdecda226735e06",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008169,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008169,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Satala",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.69223356030793,
+    -14.27123649960913,
+    -170.69223356030793,
+    -14.27123649960913
+],
+  "geometry": {"coordinates":[-170.69223356030793,-14.27123649960913],"type":"Point"}
+}

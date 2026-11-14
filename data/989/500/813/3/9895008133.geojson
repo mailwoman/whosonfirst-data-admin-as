@@ -1,0 +1,81 @@
+{
+  "id": 9895008133,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.56027257849496,-14.283676526621699,-170.56027257849496,-14.283676526621699",
+    "geom:latitude":-14.283677,
+    "geom:longitude":-170.560273,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388717: name \"Aunu\u02bbu\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388717"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388717: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388717"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388717: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388717"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Aunu\u02bbu"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388717
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"1188c62fc6e7a3541a73eb81ece0ef3c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008133,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008133,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Aunu\u02bbu",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.56027257849496,
+    -14.283676526621699,
+    -170.56027257849496,
+    -14.283676526621699
+],
+  "geometry": {"coordinates":[-170.56027257849496,-14.283676526621699],"type":"Point"}
+}

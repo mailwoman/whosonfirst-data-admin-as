@@ -1,0 +1,81 @@
+{
+  "id": 9895008140,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.68890646819352,-14.306103597709019,-170.68890646819352,-14.306103597709019",
+    "geom:latitude":-14.306104,
+    "geom:longitude":-170.688906,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388779: name \"Faganeanea\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388779"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388779: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388779"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388779: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388779"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Faganeanea"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388779
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"c19984228cd91bd1fc0543d6af3e31cf",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008140,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008140,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Faganeanea",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.68890646819352,
+    -14.306103597709019,
+    -170.68890646819352,
+    -14.306103597709019
+],
+  "geometry": {"coordinates":[-170.68890646819352,-14.306103597709019],"type":"Point"}
+}

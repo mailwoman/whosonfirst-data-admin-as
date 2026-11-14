@@ -1,0 +1,81 @@
+{
+  "id": 9895008213,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.76723976847956,-14.347214677541018,-170.76723976847956,-14.347214677541018",
+    "geom:latitude":-14.347215,
+    "geom:longitude":-170.76724,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681806: name \"Malaeloa/Ituau\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681806"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681806: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681806"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681806: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681806"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668139 (Western).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668139 (Western), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Malaeloa/Ituau"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1681806
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"8a508928647290392c4d40ffb496bc9c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008213,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008213,
+    "wof:lastmodified":1794684277,
+    "wof:name":"Malaeloa/Ituau",
+    "wof:parent_id":85668139,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.76723976847956,
+    -14.347214677541018,
+    -170.76723976847956,
+    -14.347214677541018
+],
+  "geometry": {"coordinates":[-170.76723976847956,-14.347214677541018],"type":"Point"}
+}

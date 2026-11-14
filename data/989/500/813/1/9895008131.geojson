@@ -1,0 +1,81 @@
+{
+  "id": 9895008131,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.78640646502834,-14.340825773870229,-170.78640646502834,-14.340825773870229",
+    "geom:latitude":-14.340826,
+    "geom:longitude":-170.786406,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388715: name \"Auma\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388715"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388715: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388715"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388715: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388715"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668139 (Western).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668139 (Western), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Auma"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388715
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"4687f4f7de1bb3c786831eeb8f53d5e6",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008131,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008131,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Auma",
+    "wof:parent_id":85668139,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.78640646502834,
+    -14.340825773870229,
+    -170.78640646502834,
+    -14.340825773870229
+],
+  "geometry": {"coordinates":[-170.78640646502834,-14.340825773870229],"type":"Point"}
+}

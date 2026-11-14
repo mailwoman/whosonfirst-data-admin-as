@@ -1,0 +1,80 @@
+{
+  "id": 9895008116,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-171.07390574095868,-11.05527049994658,-171.07390574095868,-11.05527049994658",
+    "geom:latitude":-11.05527,
+    "geom:longitude":-171.073906,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388627: name \"Etena\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388627"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388627: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388627"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388627: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388627"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF locality 101734481 (Swains).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF locality 101734481 (Swains), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Etena"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668137,
+        101734481,
+        102191583
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388627
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"f746bf1bd08ecb1a8c1661c75b65cbc8",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":85632697,
+            "locality_id":101734481,
+            "neighbourhood_id":9895008116,
+            "region_id":85668137
+        }
+    ],
+    "wof:id":9895008116,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Etena",
+    "wof:parent_id":101734481,
+    "wof:placetype":"neighbourhood",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -171.07390574095868,
+    -11.05527049994658,
+    -171.07390574095868,
+    -11.05527049994658
+],
+  "geometry": {"coordinates":[-171.07390574095868,-11.05527049994658],"type":"Point"}
+}

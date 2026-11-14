@@ -1,0 +1,81 @@
+{
+  "id": 9895008152,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-169.51473988273244,-14.231659451968932,-169.51473988273244,-14.231659451968932",
+    "geom:latitude":-14.231659,
+    "geom:longitude":-169.51474,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388960: name \"Lum\u0101\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388960"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388960: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388960"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388960: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388960"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668131 (Manu's).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668131 (Manu's), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Lum\u0101"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668131,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388960
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"5dc14ad059187f32a37cbe0f41f4c0fb",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008152,
+            "region_id":85668131
+        }
+    ],
+    "wof:id":9895008152,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Lum\u0101",
+    "wof:parent_id":85668131,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -169.51473988273244,
+    -14.231659451968932,
+    -169.51473988273244,
+    -14.231659451968932
+],
+  "geometry": {"coordinates":[-169.51473988273244,-14.231659451968932],"type":"Point"}
+}

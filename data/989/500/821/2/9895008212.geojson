@@ -1,0 +1,81 @@
+{
+  "id": 9895008212,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.81723976093673,-14.334159167816999,-170.81723976093673,-14.334159167816999",
+    "geom:latitude":-14.334159,
+    "geom:longitude":-170.81724,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681804: name \"Utumea West\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681804"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681804: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681804"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1681804: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1681804"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668139 (Western).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668139 (Western), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Utumea West"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1681804
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"a08f4e6a93365e2c87d0b3482ff3e49a",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008212,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008212,
+    "wof:lastmodified":1794684277,
+    "wof:name":"Utumea West",
+    "wof:parent_id":85668139,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.81723976093673,
+    -14.334159167816999,
+    -170.81723976093673,
+    -14.334159167816999
+],
+  "geometry": {"coordinates":[-170.81723976093673,-14.334159167816999],"type":"Point"}
+}

@@ -1,0 +1,81 @@
+{
+  "id": 9895008162,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.57973976959113,-14.256659225047727,-170.57973976959113,-14.256659225047727",
+    "geom:latitude":-14.256659,
+    "geom:longitude":-170.57974,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389110: name \"Onenoa\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389110"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389110: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389110"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1389110: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1389110"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Onenoa"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1389110
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"854f2dc3941385dd45500d7a37b04831",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008162,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008162,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Onenoa",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.57973976959113,
+    -14.256659225047727,
+    -170.57973976959113,
+    -14.256659225047727
+],
+  "geometry": {"coordinates":[-170.57973976959113,-14.256659225047727],"type":"Point"}
+}

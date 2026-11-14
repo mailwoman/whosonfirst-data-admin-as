@@ -1,0 +1,81 @@
+{
+  "id": 9895008124,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.82913165597296,-14.325504666124388,-170.82913165597296,-14.325504666124388",
+    "geom:latitude":-14.325505,
+    "geom:longitude":-170.829132,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388675: name \"\u2018\u0100manave\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388675"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388675: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388675"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388675: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388675"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668139 (Western).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668139 (Western), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "\u2018\u0100manave"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388675
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"d814d9a88b4c32f850caadc46c8e02bb",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008124,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008124,
+    "wof:lastmodified":1794684276,
+    "wof:name":"\u2018\u0100manave",
+    "wof:parent_id":85668139,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.82913165597296,
+    -14.325504666124388,
+    -170.82913165597296,
+    -14.325504666124388
+],
+  "geometry": {"coordinates":[-170.82913165597296,-14.325504666124388],"type":"Point"}
+}

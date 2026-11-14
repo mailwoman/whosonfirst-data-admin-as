@@ -1,0 +1,81 @@
+{
+  "id": 9895008149,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.67807316226111,-14.27221470265649,-170.67807316226111,-14.27221470265649",
+    "geom:latitude":-14.272215,
+    "geom:longitude":-170.678073,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388917: name \"Leloaloa\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388917"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388917: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388917"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388917: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388917"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Leloaloa"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388917
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"240f32d0f6b7e1c12589b0d7353645bf",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008149,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008149,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Leloaloa",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.67807316226111,
+    -14.27221470265649,
+    -170.67807316226111,
+    -14.27221470265649
+],
+  "geometry": {"coordinates":[-170.67807316226111,-14.27221470265649],"type":"Point"}
+}

@@ -1,0 +1,81 @@
+{
+  "id": 9895008126,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.5835975729007,-14.272883523064955,-170.5835975729007,-14.272883523064955",
+    "geom:latitude":-14.272884,
+    "geom:longitude":-170.583598,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388681: name \"\u0100mouli\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388681"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388681: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388681"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388681: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388681"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668127 (Eastern).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668127 (Eastern), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "\u0100mouli"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668127,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388681
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"b2b7b661f02a1a4a9b7b8849c8537196",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008126,
+            "region_id":85668127
+        }
+    ],
+    "wof:id":9895008126,
+    "wof:lastmodified":1794684276,
+    "wof:name":"\u0100mouli",
+    "wof:parent_id":85668127,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.5835975729007,
+    -14.272883523064955,
+    -170.5835975729007,
+    -14.272883523064955
+],
+  "geometry": {"coordinates":[-170.5835975729007,-14.272883523064955],"type":"Point"}
+}

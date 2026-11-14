@@ -1,0 +1,81 @@
+{
+  "id": 9895008139,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"-170.80890645476197,-14.30360357271449,-170.80890645476197,-14.30360357271449",
+    "geom:latitude":-14.303604,
+    "geom:longitude":-170.808906,
+    "iso:country":"AS",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388776: name \"Fagamalo\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388776"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388776: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388776"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1388776: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1388776"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85668139 (Western).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85668139 (Western), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Fagamalo"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632697,
+        85668139,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1388776
+    },
+    "wof:country":"AS",
+    "wof:geomhash":"0f2f57fcffd7999f98d181ba52093a9d",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632697,
+            "empire_id":136253057,
+            "locality_id":9895008139,
+            "region_id":85668139
+        }
+    ],
+    "wof:id":9895008139,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Fagamalo",
+    "wof:parent_id":85668139,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-as",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    -170.80890645476197,
+    -14.30360357271449,
+    -170.80890645476197,
+    -14.30360357271449
+],
+  "geometry": {"coordinates":[-170.80890645476197,-14.30360357271449],"type":"Point"}
+}
