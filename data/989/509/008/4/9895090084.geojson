@@ -9,7 +9,19 @@
     "geom:bbox":"-168.16592,-14.54313,-168.16592,-14.54313",
     "geom:latitude":-14.54313,
     "geom:longitude":-168.16592,
+    "gn:admin1_code":"030",
+    "gn:asciiname":"Motu o Manu",
+    "gn:country_code":"AS",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11695139,
+    "gn:latitude":-14.54313,
+    "gn:longitude":-168.16592,
+    "gn:modification_date":"2017-09-16",
+    "gn:name":"Motu o Manu",
     "gn:population":4,
+    "gn:timezone":"Pacific/Pago_Pago",
     "iso:country":"AS",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668133 (Rose Atoll), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11695139: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11695139"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895090084,
-    "wof:lastmodified":1795746207,
+    "wof:lastmodified":1795932335,
     "wof:name":"Motu o Manu",
     "wof:parent_id":85668133,
     "wof:placetype":"locality",
